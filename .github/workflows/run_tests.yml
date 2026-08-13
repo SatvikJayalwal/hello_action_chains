@@ -1,7 +1,10 @@
 name: Run Pytest Selenium Tests
 
 on:
-  workflow_dispatch: # Gives you a manual "Run" button on GitHub
+  push:
+    branches:
+      - main # Automatically runs every time you push to the main branch
+  workflow_dispatch: # Gives you a manual "Run" button on the GitHub Actions page
   schedule:
     - cron: '50 20 * * *' # Scheduled time (8:50 PM UTC)
 
