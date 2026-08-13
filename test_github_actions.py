@@ -3,7 +3,7 @@ from selenium.webdriver.chrome.options import Options
 
 def test_google():
     chrome_options = Options()
-    chrome_options.add_argument("--start-headless")
+    chrome_options.add_argument("--headless")
     driver = webdriver.Chrome(options=chrome_options)
 
     driver.get("https://www.google.com")

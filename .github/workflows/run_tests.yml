@@ -22,4 +22,4 @@ jobs:
         run: pip install pytest selenium
 
       - name: 4. Execute the Pytest script
-        run: python -m pytest test_action_chains.py -v -s
+        run: python -m pytest test_github_actions.py -v -s
